@@ -48,6 +48,19 @@
         "retrieval-augmented-generation",
         "japanese"
       ]
+    },
+    {
+      "name": "course",
+      "source": {
+        "source": "github",
+        "repo": "to884/info-hive-course"
+      },
+      "description": "Wiki の記事から、演習と修了クイズを含む日本語の HTML 教材を作る。",
+      "author": {
+        "name": "to884"
+      },
+      "repository": "https://github.com/to884/info-hive-course",
+      "category": "productivity"
     }
   ]
 }
